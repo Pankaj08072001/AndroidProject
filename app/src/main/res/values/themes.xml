@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base application theme -->
+    <style name="Theme.TestTwo" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Set window background to your dynamic color -->
+        <item name="android:windowBackground">@color/material_dynamic_primary10</item>
+        <item name="colorPrimary">@color/material_dynamic_primary10</item>
+        <item name="colorPrimaryVariant">@color/material_dynamic_primary90</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+    </style>
+
+</resources>
+
